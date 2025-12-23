@@ -1,0 +1,39 @@
+{
+  "name": "pdf-keyword-highlighter",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "A modern web application that highlights lines containing keywords in PDF documents. Upload a PDF, enter a keyword, and download the highlighted result.",
+  "main": "index.js",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "pdf",
+    "highlighter",
+    "keyword",
+    "search",
+    "pdfjs",
+    "pdf-lib",
+    "react",
+    "vite"
+  ],
+  "author": "",
+  "license": "ISC",
+  "repository": {
+    "type": "git",
+    "url": ""
+  },
+  "dependencies": {
+    "file-saver": "^2.0.5",
+    "pdf-lib": "^1.17.1",
+    "pdfjs-dist": "^5.4.449",
+    "react": "^19.2.1",
+    "react-dom": "^19.2.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^5.1.2",
+    "vite": "^7.2.7"
+  }
+}
